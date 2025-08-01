@@ -38,3 +38,10 @@
    ```
 5. In **Honeycomb**, use **BubbleUp** in the Traces view to compare spans with
    differing `scenario` attributes (e.g., error vs. happy‑path).
+
+## Screenshots
+
+![](goodtrace.png?raw=true)
+![](bubbleup.png?raw=true)
+![](errortrace.png?raw=true)
+
